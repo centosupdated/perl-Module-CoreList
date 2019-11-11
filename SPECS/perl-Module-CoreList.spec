@@ -7,7 +7,7 @@ Name:           perl-Module-CoreList
 # Epoch to compete with perl.spec
 Epoch:          1
 Version:        5.20180414
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        What modules are shipped with versions of perl
 License:        GPL+ or Artistic
 URL:            http://search.cpan.org/dist/Module-CoreList/
@@ -87,6 +87,9 @@ make test
 %{_mandir}/man1/corelist.*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1:5.20180414-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Mon Apr 16 2018 Petr Pisar <ppisar@redhat.com> - 1:5.20180414-1
 - 5.20180414_24 bump
 
